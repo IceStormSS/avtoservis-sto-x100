@@ -4,6 +4,6 @@
 
 - Адреса: Луцьк, вул. Теремнівська, 99
 - Телефон: +380 50 666 4788
-- Сайт: https://icestormss.github.io/avtoservis-04-sto-x100/
+- Сайт: https://icestormss.github.io/avtoservis-sto-x100/
 
 Один файл `index.html` + два фото в `img/`. Ніяких збірок і залежностей.
